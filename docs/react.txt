@@ -1,0 +1,1 @@
+ReAct is a prompting framework that combines reasoning and acting. The model is prompted to generate both a reasoning trace and an action for a given task. This allows the model to interact with external tools and incorporate new information into its reasoning process.

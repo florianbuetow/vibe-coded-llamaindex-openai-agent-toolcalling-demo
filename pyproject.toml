@@ -1,0 +1,16 @@
+[project]
+name = "autogen-llama-index-agent"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic",
+    "autogen==0.7.1",
+    "llama-index",
+    "fasttext",
+    "fastembed",
+    "llama-index-embeddings-fastembed",
+    "python-dotenv",
+    "ruff"
+]
+
+

@@ -1,0 +1,1 @@
+Chain-of-thought prompting is a technique that encourages a large language model to explain its reasoning process step-by-step. By breaking down a complex problem into a series of intermediate steps, the model is more likely to arrive at a correct answer.

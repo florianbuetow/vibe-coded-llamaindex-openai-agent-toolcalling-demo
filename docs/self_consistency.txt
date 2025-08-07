@@ -1,0 +1,1 @@
+Self-consistency is a technique that involves sampling multiple diverse reasoning paths from a language model and then selecting the most consistent answer. This approach can improve the accuracy of the model's responses, especially for complex reasoning tasks.
