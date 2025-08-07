@@ -162,6 +162,46 @@ Each test shows:
 - Question and Answer pairs
 - ✅ Test completion status
 
+## Demo Output
+
+Here's what a successful `make test` looks like:
+
+```bash
+$ make test
+uv sync
+find . -type f -name "*.pyc" -delete
+find . -type d -name "__pycache__" -delete
+cd src && uv run python test_agent.py
+Loading llama_index.core.storage.kvstore.simple_kvstore from ../data/docstore.json.
+Loading llama_index.core.storage.kvstore.simple_kvstore from ../data/index_store.json.
+Testing agent with predefined questions...
+
+Test 1/6: What is chain-of-thought prompting?
+----------------------------------------
+🔍 Search returned 289 characters
+Answer: Chain-of-thought prompting is a technique used in large language models, which prompts the model to explain its reasoning process in a step-by-step manner. This approach breaks down a complex problem into a series of intermediate steps, which can help guide the model to arrive at the correct answer more accurately.
+✅ Test completed successfully
+
+Test 2/6: How does ReAct prompting work?
+----------------------------------------
+🔍 Search returned 267 characters  
+Answer: ReAct prompting is a unique method that combines reasoning and acting in a single framework. It encourages a model to generate both a reasoning trace and an action related to a particular task. The primary advantage is that it allows the model to interact with external tools and incorporate new information into its reasoning process.
+✅ Test completed successfully
+
+Test 3/6: Explain self-consistency in prompting
+----------------------------------------
+🔍 Search returned 280 characters
+Answer: Self-consistency in prompting refers to a technique where various reasoning paths are exploited from a language model, and the answer that displays the most consistency is chosen. This method can help to improve the accuracy of the model's responses, especially in tasks that demand complex reasoning.
+✅ Test completed successfully
+
+All 6 tests completed!
+```
+
+The test suite demonstrates the agent successfully:
+- 🔍 Retrieving relevant document content using FastText embeddings
+- 🤖 Generating natural language responses with OpenAI GPT-4
+- ✅ Completing all test questions with contextually accurate answers
+
 ## Technical Notes
 
 - **No LLM calls for search**: FastText embeddings enable fast, local semantic search
